@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "skills": {
+    "openclaw-tavily-search": {
+      "version": "0.1.0",
+      "installedAt": 1773632641087
+    },
+    "agent-browser": {
+      "version": "0.2.0",
+      "installedAt": 1773632644009
+    },
+    "find-skills": {
+      "version": "0.1.0",
+      "installedAt": 1773632645413
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1773632646845
+    },
+    "weather": {
+      "version": "1.0.0",
+      "installedAt": 1773632650029
+    },
+    "tencentcloud-lighthouse-skill": {
+      "version": "1.0.0",
+      "installedAt": 1773632652197
+    },
+    "tencent-docs": {
+      "version": "1.0.12",
+      "installedAt": 1773632655002
+    },
+    "tencent-cos-skill": {
+      "version": "1.0.6",
+      "installedAt": 1773632657427
+    },
+    "self-improving-agent": {
+      "version": "1.0.11",
+      "installedAt": 1773911399428
+    },
+    "skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1773911455197
+    },
+    "ontology": {
+      "version": "0.1.2",
+      "installedAt": 1773911509018
+    },
+    "getnote": {
+      "version": "1.5.1",
+      "installedAt": 1774070941193
+    },
+    "miliger-playwright-scraper": {
+      "version": "1.2.0",
+      "installedAt": 1774242230953
+    },
+    "memory-setup-openclaw": {
+      "version": "1.0.0",
+      "installedAt": 1774243253821
+    },
+    "ai-humanizer": {
+      "version": "2.1.0",
+      "installedAt": 1774255117584
+    },
+    "local-whisper": {
+      "version": "1.0.0",
+      "installedAt": 1774348051139
+    },
+    "openai-whisper-api": {
+      "version": "1.0.0",
+      "installedAt": 1774348440642
+    },
+    "ceo": {
+      "version": "1.1.3",
+      "installedAt": 1774356279989
+    },
+    "news-aggregator": {
+      "version": "1.0.3",
+      "installedAt": 1774363749892
+    },
+    "academic-search": {
+      "version": "1.0.0",
+      "installedAt": 1774363753026
+    },
+    "gemini-deep-research": {
+      "version": "1.0.0",
+      "installedAt": 1774363755478
+    },
+    "xiaohongshu-deep-research": {
+      "version": "1.2.1",
+      "installedAt": 1774363764949
+    },
+    "multi-search-engine-2-0-1": {
+      "version": "1.0.0",
+      "installedAt": 1774363774768
+    },
+    "zai-search": {
+      "version": "1.0.0",
+      "installedAt": 1774363777200
+    },
+    "rss-aggregator": {
+      "version": "1.0.2",
+      "installedAt": 1774363783633
+    },
+    "hot-news-aggregator": {
+      "version": "1.0.0",
+      "installedAt": 1774363786187
+    },
+    "youtube-watcher": {
+      "version": "1.0.0",
+      "installedAt": 1774364771117
+    },
+    "youtube-transcript": {
+      "version": "1.0.1",
+      "installedAt": 1774364778065
+    },
+    "gemini-yt-video-transcript": {
+      "version": "1.0.4",
+      "installedAt": 1774365346733
+    },
+    "transcriptapi": {
+      "version": "1.4.1",
+      "installedAt": 1774365407770
+    },
+    "smart-cron": {
+      "version": "1.0.0",
+      "installedAt": 1774369777783
+    }
+  }
+}
